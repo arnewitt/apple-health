@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Apple Health personal data — NEVER commit
+data/*
+!data/.gitkeep
+*.xml
+*.zip
+CLAUDE.md
